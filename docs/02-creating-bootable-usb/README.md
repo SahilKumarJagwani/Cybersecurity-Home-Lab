@@ -40,10 +40,6 @@ Launched Rufus and selected the downloaded Proxmox VE ISO image. The USB drive w
 
 Select DD Image Mode, DD mode writes the image to the USB drive as a raw image rather than treating the ISO as a collection of files.
 
-![DD Mode Confirmation](../../assets/images/usb-preparation/05-dd-mode-confirmation.png)
-
-*Rufus DD Image mode confirmation.*
-
 Start the process of writing the Proxmox ISO to the USB drive. Rufus began preparing the USB drive and writing the installation image.
 
 ## USB Partitions
