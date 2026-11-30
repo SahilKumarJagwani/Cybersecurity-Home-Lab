@@ -34,17 +34,25 @@ Official website: https://rufus.ie/
 
 Launched Rufus and selected the downloaded Proxmox VE ISO image. The USB drive was selected as the target device, and the Proxmox ISO was selected under Boot selection. Rufus was configured to write the installation image to the USB drive.
 
-<div align="center">
-  <img src="../../assets/images/usb-preparation/04-rufus-initial-configuration.jpeg" width="32%" alt="Rufus initial configuration">
-  <img src="../../assets/images/usb-preparation/05-rufus-writing-process.jpeg" width="32%" alt="Rufus writing process">
-  <img src="../../assets/images/usb-preparation/06-rufus-completed.jpeg" width="32%" alt="Rufus completed">
-</div>
-
-<p align="center">
-  <em>
-    Rufus configuration, ISO writing process, and successful completion.
-  </em>
-</p>
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="../../assets/images/usb-preparation/04-rufus-initial-configuration.png" width="100%" alt="Rufus initial configuration">
+      <br>
+      <sub>01. USB drive detected</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="../../assets/images/usb-preparation/05-rufus-writing-process.png" width="100%" alt="Rufus writing process">
+      <br>
+      <sub>02. Writing Proxmox ISO</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="../../assets/images/usb-preparation/06-rufus-completed.png" width="100%" alt="Rufus completed">
+      <br>
+      <sub>03. USB creation completed</sub>
+    </td>
+  </tr>
+</table>
 
 Select DD Image Mode, DD mode writes the image to the USB drive as a raw image rather than treating the ISO as a collection of files.
 
