@@ -35,9 +35,9 @@ Official website: https://rufus.ie/
 Launched Rufus and selected the downloaded Proxmox VE ISO image. The USB drive was selected as the target device, and the Proxmox ISO was selected under Boot selection. Rufus was configured to write the installation image to the USB drive.
 
 <div align="center">
-  <img src="../../assets/images/usb-preparation/04-rufus-initial-configuration.png" width="32%" alt="Rufus initial configuration">
-  <img src="../../assets/images/usb-preparation/05-rufus-writing-process.png" width="32%" alt="Rufus writing process">
-  <img src="../../assets/images/usb-preparation/06-rufus-completed.png" width="32%" alt="Rufus completed">
+  <img src="../../assets/images/usb-preparation/04-rufus-initial-configuration.jpeg" width="32%" alt="Rufus initial configuration">
+  <img src="../../assets/images/usb-preparation/05-rufus-writing-process.jpeg" width="32%" alt="Rufus writing process">
+  <img src="../../assets/images/usb-preparation/06-rufus-completed.jpeg" width="32%" alt="Rufus completed">
 </div>
 
 <p align="center">
