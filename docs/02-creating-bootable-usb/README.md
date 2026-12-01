@@ -8,13 +8,21 @@ For this, I downloaded the Proxmox VE ISO image and used Rufus to write it to a 
 
 This USB drive would later be used to boot the Dell OptiPlex and install Proxmox VE directly onto its internal NVMe SSD.
 
+<p align="center">
+  <img src="../../assets/images/usb-preparation/00-usb-drive.jpg"
+       alt="SanDisk USB drive used to create the Proxmox installer"
+       width="60%">
+</p>
+
+_The SanDisk Cruzer Blade 32GB USB drive used to create the Proxmox VE bootable installer._
+
 ## Download Proxmox VE ISO
 
 Official download page: https://www.proxmox.com/en/downloads
 
 ![Proxmox ISO Download](../../assets/images/usb-preparation/01-proxmox-iso-download.png)
 
-*Proxmox VE 9.3 ISO download page.*
+_Proxmox VE 9.3 ISO download page._
 
 ## Download Rufus
 
@@ -28,7 +36,7 @@ Official website: https://rufus.ie/
 
 ![Rufus Download](../../assets/images/usb-preparation/02-rufus-download.png)
 
-*Rufus download page showing the available versions.*
+_Rufus download page showing the available versions._
 
 ## Configure Rufus
 
@@ -64,7 +72,7 @@ After creating the bootable USB, I noticed that Windows File Explorer displayed 
 
 ![USB Partitions](../../assets/images/usb-preparation/08-usb-partitions.png)
 
-*Windows File Explorer displaying the partitions created on the USB drive.*
+_Windows File Explorer displaying the partitions created on the USB drive._
 
 ## Next Step
 
