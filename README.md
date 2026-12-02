@@ -32,15 +32,15 @@ The architecture will evolve as the project progresses.
 | ------- | ------------------------------------------------------------------------------------------- | --------- |
 | 02      | [Creating a Bootable Proxmox USB](docs/02-creating-bootable-usb/README.md)                  | Completed |
 | 03      | [Proxmox VE Installation and Initial Configuration](docs/03-proxmox-installation/README.md) | Completed |
-| 04      | Network Architecture                                                                        | Planned   |
-| 05      | Wazuh Deployment                                                                            | Planned   |
+| 04      | [Ubuntu Server and Wazuh Deployment](docs/04-ubuntu-wazuh/README.md)                        | Completed |
+| 05      | Windows 11 VM Deployment                                                                    | Planned   |
 
 Additional chapters will be added as the home lab develops.
 
 ## Project Status
 
-**Current stage:** Proxmox VE 9.3 installation and initial configuration completed. The virtualization server is installed and accessible through its web interface.
+**Current stage:** Proxmox VE 9.3 is installed and configured. Ubuntu Server 24.04.5 LTS is deployed in a virtual machine, and Wazuh 4.14.11 has been installed
 
-**Next:** Building the SOC network - configuring virtual networking to safely isolate security testing virtual machines.
+**Next:** Deploying a Windows 11 virtual machine and preparing it for endpoint monitoring using Sysmon and the Wazuh Agent.
 
 More updates will be added as the lab is built.
