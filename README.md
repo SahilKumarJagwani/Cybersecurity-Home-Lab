@@ -32,7 +32,7 @@ The architecture will evolve as the project progresses.
 | ------- | ------------------------------------------------------------------------------------------- | --------- |
 | 02      | [Creating a Bootable Proxmox USB](docs/02-creating-bootable-usb/README.md)                  | Completed |
 | 03      | [Proxmox VE Installation and Initial Configuration](docs/03-proxmox-installation/README.md) | Completed |
-| 04      | [Ubuntu Server and Wazuh Deployment](docs/04-ubuntu-wazuh/README.md)                        | Completed |
+| 04      | [Ubuntu Server and Wazuh Deployment](docs/04-ubuntu-wazuh-deployment/README.md)             | Completed |
 | 05      | Windows 11 VM Deployment                                                                    | Planned   |
 
 Additional chapters will be added as the home lab develops.
