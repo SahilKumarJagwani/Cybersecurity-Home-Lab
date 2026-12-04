@@ -40,8 +40,6 @@ Additional chapters will be added as the home lab develops.
 
 ## Project Status
 
-## Project Status
-
 **Current stage:** Proxmox VE 9.3 is installed and configured. Ubuntu Server 24.04.5 LTS is deployed in a virtual machine, and Wazuh 4.14.11 has been installed. A Windows 11 virtual machine has also been deployed and integrated with Wazuh using the Wazuh Agent and Sysmon.
 
 **Next:** Continue developing the SOC monitoring environment by generating and analyzing Windows security events and exploring Wazuh detection capabilities.
