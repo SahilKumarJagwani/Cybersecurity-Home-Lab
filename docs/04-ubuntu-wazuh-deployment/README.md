@@ -231,3 +231,5 @@ The Wazuh all-in-one installation was performed on this virtual machine, providi
 ## Next Step
 
 Deploying the Windows 11 virtual machine and preparing it for monitoring with Sysmon and the Wazuh Agent.
+
+**Next Chapter:** [05 - Windows 11 VM Deployment](../05-windows-11-vm-deployment/README.md)

@@ -188,3 +188,5 @@ The Dell OptiPlex was now ready to serve as the virtualization host for the cybe
 ## Next Step
 
 The next phase is to plan and configure the virtual machines and network environment required for the SOC lab.
+
+**Next Chapter:** [04 - Ubuntu-Wazuh Deployment](../04-ubuntu-wazuh-deployment/README.md)
