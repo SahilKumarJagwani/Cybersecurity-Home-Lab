@@ -28,20 +28,21 @@ The architecture will evolve as the project progresses.
 
 ## Project Documentation
 
-| Chapter | Description                                                                                 | Status    |
-| ------- | ------------------------------------------------------------------------------------------- | --------- |
-| 02      | [Creating a Bootable Proxmox USB](docs/02-creating-bootable-usb/README.md)                  | Completed |
-| 03      | [Proxmox VE Installation and Initial Configuration](docs/03-proxmox-installation/README.md) | Completed |
-| 04      | [Ubuntu Server and Wazuh Deployment](docs/04-ubuntu-wazuh-deployment/README.md)             | Completed |
-| 05      | [Windows 11 VM Deployment](docs/05-windows-11-vm-deployment/README.md)                      | Completed |
-| 06      | SOC Monitoring and Event Analysis                                                           | Pending   |
+| Chapter | Description                                                                                    | Status    |
+| ------- | ---------------------------------------------------------------------------------------------- | --------- |
+| 02      | [Creating a Bootable Proxmox USB](docs/02-creating-bootable-usb/README.md)                     | Completed |
+| 03      | [Proxmox VE Installation and Initial Configuration](docs/03-proxmox-installation/README.md)    | Completed |
+| 04      | [Ubuntu Server and Wazuh Deployment](docs/04-ubuntu-wazuh-deployment/README.md)                | Completed |
+| 05      | [Windows 11 VM Deployment](docs/05-windows-11-vm-deployment/README.md)                         | Completed |
+| 06      | [Linux Endpoint Deployment and Wazuh Integration](docs/06-linux-endpoint-deployment/README.md) | Completed |
+| 07      | SOC Monitoring, Detection, and Investigation                                                   | Planned   |
 
 Additional chapters will be added as the home lab develops.
 
 ## Project Status
 
-**Current stage:** Proxmox VE 9.3 is installed and configured. Ubuntu Server 24.04.5 LTS is deployed in a virtual machine, and Wazuh 4.14.11 has been installed. A Windows 11 virtual machine has also been deployed and integrated with Wazuh using the Wazuh Agent and Sysmon.
+**Current stage:** Proxmox VE 9.3 is installed and configured. Ubuntu Server 24.04.5 LTS is deployed as the Wazuh server, with Wazuh 4.14.11 installed. Windows 11 and Ubuntu Linux endpoint VMs have been deployed and integrated with Wazuh for security monitoring. Sysmon is installed on the Windows endpoint, and Linux authentication events are being collected and monitored.
 
-**Next:** Continue developing the SOC monitoring environment by generating and analyzing Windows security events and exploring Wazuh detection capabilities.
+**Next:** Continue developing the SOC monitoring environment by analyzing security events, exploring Wazuh detection capabilities, and practicing alert investigation across Windows and Linux endpoints.
 
 More updates will be added as the lab develops.
