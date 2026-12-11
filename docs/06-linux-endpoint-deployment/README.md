@@ -58,7 +58,7 @@ The goal was to enroll this Linux endpoint in my existing Wazuh server and expan
 <img src="../../assets/images/linux-endpoint-deployment/13-ubuntu-server-installation-mirror-configuration-setup.png" width="100%" alt="Ubuntu Server mirror configuration">
 </td>
 <td width="33%" align="center" style="border:1px solid #888;">
-<img src="../../assets/images/linux-endpoint-deployment/14-linux-guided-storage-configuration.png" width="100%" alt="Linux guided storage configuration">
+<img src="../../assets/images/linux-endpoint-deployment/14-linux-Guided-storage-configuration.png" width="100%" alt="Linux guided storage configuration">
 </td>
 <td width="33%" align="center" style="border:1px solid #888;">
 <img src="../../assets/images/linux-endpoint-deployment/15-linux-storage-configuration.png" width="100%" alt="Linux storage configuration">
