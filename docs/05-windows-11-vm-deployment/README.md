@@ -221,3 +221,5 @@ The Windows endpoint was deployed and integrated into my home lab monitoring env
 ## Next Step
 
 The next stage of the project will focus on generating and analyzing additional Windows security events, exploring Wazuh detection capabilities, and building a more complete SOC monitoring workflow.
+
+**Next Chapter:** [06 - Linux Endpoint Deployment and Wazuh Integration](../06-linux-endpoint-deployment/README.md)
